@@ -1,5 +1,5 @@
 Mems Project
 ============
 
-* [User Stories](github.com/Nursultankarimov/mems/wiki/User-Stories)
+* [User Stories](https://github.com/Nursultankarimov/mems/wiki/User-Stories)
 * Storyboards
